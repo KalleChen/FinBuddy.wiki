@@ -61,6 +61,7 @@ FinBuddy aims to make personal finance management as simple as possible, allowin
 - nextjs
 - typescript
 - eslint & prettier
+- storybook (?
 - Chartjs (?
 - bun (?
 
