@@ -45,3 +45,29 @@ FinBuddy aims to make personal finance management as simple as possible, allowin
 #### Collaboration
 - **Shared Budgets**: Create budgets that multiple users can contribute to.
 - **Expense Splitting**: Automatically split expenses among group members.
+
+
+## Tech list
+
+### Backend
+
+- django
+- graphql
+- PostgreSQL
+- flake8 linter & black formatter
+
+### Frontend
+
+- nextjs
+- typescript
+- eslint & prettier
+- Chartjs (?
+- bun (?
+
+### Infra
+
+- CI/CD: github action
+- precommit
+- Celery worker (?
+- GCP (?
+- Vercel (?
