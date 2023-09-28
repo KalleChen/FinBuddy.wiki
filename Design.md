@@ -1,0 +1,1 @@
+[Figma](https://www.figma.com/file/cUvk2g65oDWwBlYRsdtcwb/FinBuddy?type=design&mode=design&t=lO58timOOLQSdQdq-1)
