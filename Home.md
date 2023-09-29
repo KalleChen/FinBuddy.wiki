@@ -1,6 +1,6 @@
 # Welcome to the FinBuddy wiki!
 
-Personal Finance Tracker is designed to empower individuals in managing their financial life. Built on a robust Django backend and a sleek PWA frontend, the platform offers a range of features to track income, monitor expenses, set budgets, and visualize financial data.
+A Personal Finance Tracker designed to empower individuals in managing their financial life. Built on a robust Django backend and a sleek PWA frontend, the platform offers a range of features to track income, monitor expenses, set budgets, and visualize financial data.
 
 FinBuddy aims to make personal finance management as simple as possible, allowing users to focus on what matters most—achieving their financial goals.
 
